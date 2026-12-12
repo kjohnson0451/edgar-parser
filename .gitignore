@@ -87,3 +87,6 @@ kubeconfig
 # --- OS ---
 .DS_Store
 Thumbs.db
+
+# Schema fetched at build time from the pinned edgar-schemas tag (make fetch-schema)
+/.schema/
