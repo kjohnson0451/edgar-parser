@@ -1,0 +1,15 @@
+name: schema-drift
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check-schema-drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: astral-sh/setup-uv@v7
+      - name: Fetch schema
+        run: make fetch-schema
+      - name: Diff regenerated model against committed file
+        run: scripts/check-generated.sh
