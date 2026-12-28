@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<!-- Synthetic filing. The companies and people are made up. -->
+<ownershipDocument>
+    <schemaVersion>X0508</schemaVersion>
+    <documentType>4</documentType>
+    <periodOfReport>2026-01-15</periodOfReport>
+    <issuer>
+        <issuerCik>0009999991</issuerCik>
+        <issuerName>Example Widgets Inc.</issuerName>
+        <issuerTradingSymbol>EXWI</issuerTradingSymbol>
+    </issuer>
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0009999992</rptOwnerCik>
+            <rptOwnerName>Sample Pat</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+    <derivativeTable>
+        <derivativeTransaction>
+            <securityTitle><value>Stock Option</value></securityTitle>
+            <conversionOrExercisePrice><value>10.00</value></conversionOrExercisePrice>
+            <transactionDate><value>2026-01-15</value></transactionDate>
+        </derivativeTransaction>
+    </derivativeTable>
+</ownershipDocument>
