@@ -11,6 +11,6 @@
 - `src/edgar_parser/filing_envelope_generated.py` is generated. Don't edit it.
 - Route handlers stay thin. Parsing code knows nothing about HTTP.
 - Shares and prices are `Decimal`, never float.
-- FastAPI returns 422 for validation errors by default. Override that to 500
+- Validation errors return 500, not FastAPI's default 422. Keep that override
   (ADR-0007).
 - Relevant ADRs: 0002, 0004, 0006, 0007.

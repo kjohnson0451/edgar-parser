@@ -25,6 +25,20 @@ Check it's up:
 curl localhost:8000/healthz
 ```
 
+## Run with Docker
+
+```bash
+docker build -t edgar-parser:0.1.0 .
+docker run --rm -p 8123:8000 edgar-parser:0.1.0
+```
+
+This uses port 8123 because the kind cluster in `edgar-pipeline` uses 8000.
+Check it's up from another terminal:
+
+```bash
+curl localhost:8123/healthz
+```
+
 ## API
 
 `POST /api/v1/filings` takes a `FilingEnvelope`, defined in `edgar-schemas`.
