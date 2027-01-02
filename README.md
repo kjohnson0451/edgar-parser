@@ -4,8 +4,8 @@ Python service in Edgar Pipeline that parses SEC EDGAR filings into
 structured data. It receives filings from `edgar-fetcher` and hands parsed
 results to `edgar-store`.
 
-`edgar-store` doesn't exist yet. Until it does, parsed filings are logged and
-discarded.
+`edgar-store` can't accept filings yet. Until it can, parsed filings are logged
+and discarded.
 
 ## Requirements
 
