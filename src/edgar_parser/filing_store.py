@@ -17,7 +17,7 @@ class FilingStore(Protocol):
 
 
 class LoggingFilingStore:
-    """Temporary stand-in until edgar-store exists. Doesn't persist anything.
+    """Temporary stand-in until edgar-store accepts filings. Persists nothing.
 
     Logs a summary of each filing and discards the data. Replace it with an
     HTTP client for edgar-store (ADR-0003).
